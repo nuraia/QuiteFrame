@@ -1,0 +1,27 @@
+{
+  "experiment": "QuietFrame Step 3: privacy coverage on annotated background video",
+  "timestamp": "2026-11-05T22:43:21.435319",
+  "background": "E:\\Kernel_Vector\\ML_project\\Video-call-virtual-background-privacy\\quietframe_video_test\\bystander_privacy_m1\\assets\\background\\crowd2.mp4",
+  "foreground_used": false,
+  "video_sha256": "586c812c3f0a2e6f3ed220ff686d9aea628a7e2f3b5ba533fa5c354d0f02dea5",
+  "annotation_sha256": "067477bd4db29ca79b45813906711c2b073ec41e160c9265515725d6e350ddfd",
+  "annotations": "E:\\Kernel_Vector\\ML_project\\Video-call-virtual-background-privacy\\quietframe_video_test\\bystander_privacy_m1\\results\\face_gt_crowd2_v2.json",
+  "width": 640,
+  "height": 360,
+  "frames_decoded": 80,
+  "annotated_frames": 80,
+  "adjacent_labeled_pairs": 79,
+  "detector": "BlazeFace full-range",
+  "model_selection": 1,
+  "confidence": 0.5,
+  "padding": 0.25,
+  "holds": [
+    0,
+    3,
+    5
+  ],
+  "coverage_threshold": 0.95,
+  "min_iou": 0.1,
+  "max_center_distance": 0.85,
+  "note": "Geometric GT-face-box coverage proxy only. Not proof of non-identifiability or legal privacy compliance. Evaluates background video only; no foreground segmentation FPS."
+}

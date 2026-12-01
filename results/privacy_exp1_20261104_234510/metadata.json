@@ -1,0 +1,40 @@
+{
+  "experiment": "QuietFrame Experiment 1: foreground segmentation plus background face anonymization",
+  "timestamp": "2026-11-04T23:45:10.028971",
+  "foreground": "E:\\Kernel_Vector\\ML_project\\Video-call-virtual-background-privacy\\quietframe_video_test\\bystander_privacy_m1\\assets\\foreground\\speaker.mp4",
+  "background": "E:\\Kernel_Vector\\ML_project\\Video-call-virtual-background-privacy\\quietframe_video_test\\bystander_privacy_m1\\assets\\background\\crowd.mp4",
+  "foreground_sha256": "ffea6d55597f5e6af0971cc76b2a7ed3cc2e23435c39fdf268d3370b4b5d9821",
+  "background_sha256": "05b8a5ebd88544ae5bcf8a78dbc51b7b2fff6d3d7560f3ece3e588f3194166df",
+  "yunet_model_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+  "python": "3.11.2 (tags/v3.11.2:878ead1, Feb  7 2023, 16:38:35) [MSC v.1934 64 bit (AMD64)]",
+  "os": "Windows-10-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "opencv": "4.11.0",
+  "mediapipe": "0.10.21",
+  "numpy": "1.26.4",
+  "psutil": "7.2.2",
+  "width": 640,
+  "height": 360,
+  "frames_requested": 150,
+  "threads": 2,
+  "output_video_fps": 20.0,
+  "model_selection": 0,
+  "score_threshold": 0.65,
+  "roi_padding_fraction": 0.25,
+  "warmup_frames": 5,
+  "methods": [
+    "pixelate",
+    "avatar",
+    "blur"
+  ],
+  "experimental_limitations": [
+    "No ground-truth face annotations; anonymization recall is NOT measured.",
+    "Blur and pixelation do not guarantee irreversible privacy.",
+    "Synthetic avatar is a 2D geometric illustration, not a generative face model.",
+    "Foreground segmentation preserves any person segmented in the foreground source.",
+    "Measured pipeline FPS includes decode, compute and MP4 encoding; excludes sample image and CSV artifact writing.",
+    "Full wall FPS includes saved PNGs and other benchmarking artifacts.",
+    "Offline throughput does not establish real-time webcam or conferencing performance.",
+    "Each method runs sequentially; repeat and rotate order to limit thermal/order bias."
+  ]
+}

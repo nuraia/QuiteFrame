@@ -1,0 +1,13 @@
+﻿scene,foreground_source_frame,background_source_frame,detections,active_masks,persisted_masks,hold,before_path,after_path,side_by_side_path
+ordinary,10,10,3,3,0,3,results\three_case_review\ordinary\ordinary_f0010_before.png,results\three_case_review\ordinary\ordinary_f0010_after.png,results\three_case_review\ordinary\ordinary_f0010_side_by_side.png
+reflection,10,10,2,3,1,3,results\three_case_review\reflection\reflection_f0010_before.png,results\three_case_review\reflection\reflection_f0010_after.png,results\three_case_review\reflection\reflection_f0010_side_by_side.png
+crowded,10,10,6,6,0,3,results\three_case_review\crowded\crowded_f0010_before.png,results\three_case_review\crowded\crowded_f0010_after.png,results\three_case_review\crowded\crowded_f0010_side_by_side.png
+ordinary,20,20,3,3,0,3,results\three_case_review\ordinary\ordinary_f0020_before.png,results\three_case_review\ordinary\ordinary_f0020_after.png,results\three_case_review\ordinary\ordinary_f0020_side_by_side.png
+reflection,20,20,2,2,0,3,results\three_case_review\reflection\reflection_f0020_before.png,results\three_case_review\reflection\reflection_f0020_after.png,results\three_case_review\reflection\reflection_f0020_side_by_side.png
+crowded,20,20,3,5,2,3,results\three_case_review\crowded\crowded_f0020_before.png,results\three_case_review\crowded\crowded_f0020_after.png,results\three_case_review\crowded\crowded_f0020_side_by_side.png
+ordinary,40,40,3,3,0,3,results\three_case_review\ordinary\ordinary_f0040_before.png,results\three_case_review\ordinary\ordinary_f0040_after.png,results\three_case_review\ordinary\ordinary_f0040_side_by_side.png
+reflection,40,40,3,4,1,3,results\three_case_review\reflection\reflection_f0040_before.png,results\three_case_review\reflection\reflection_f0040_after.png,results\three_case_review\reflection\reflection_f0040_side_by_side.png
+crowded,40,40,5,5,0,3,results\three_case_review\crowded\crowded_f0040_before.png,results\three_case_review\crowded\crowded_f0040_after.png,results\three_case_review\crowded\crowded_f0040_side_by_side.png
+ordinary,60,60,3,3,0,3,results\three_case_review\ordinary\ordinary_f0060_before.png,results\three_case_review\ordinary\ordinary_f0060_after.png,results\three_case_review\ordinary\ordinary_f0060_side_by_side.png
+reflection,60,60,4,4,0,3,results\three_case_review\reflection\reflection_f0060_before.png,results\three_case_review\reflection\reflection_f0060_after.png,results\three_case_review\reflection\reflection_f0060_side_by_side.png
+crowded,60,60,6,7,1,3,results\three_case_review\crowded\crowded_f0060_before.png,results\three_case_review\crowded\crowded_f0060_after.png,results\three_case_review\crowded\crowded_f0060_side_by_side.png

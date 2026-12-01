@@ -1,0 +1,4 @@
+﻿hold,repeat,frames,throughput_fps_measured,mean_processing_ms,p95_processing_ms,mean_decode_resize_ms,mean_detect_ms,mean_track_ms,mean_mask_render_ms,mean_segmentation_composite_ms,mean_encode_ms,mean_cpu_percent_process,mean_ram_mb_process,segmentation_ok_frames,total_detected_boxes,persisted_mask_instances,gt_face_instances,gt_exposed_at_95,gt_exposure_percent,gt_mean_coverage_percent
+0,1,10,7.019,142.463,213.62,96.601,19.596,0.171,0.373,25.722,0.001,196.79,768.049,10,29,0,40,39,97.5,57.89
+3,1,10,6.804,146.979,228.545,96.892,21.978,0.249,0.384,27.475,0.001,206.38,770.158,10,29,1,40,39,97.5,59.79
+5,1,10,8.404,118.986,185.854,78.095,18.054,0.114,0.345,22.376,0.001,210.22,778.018,10,29,1,40,39,97.5,59.79

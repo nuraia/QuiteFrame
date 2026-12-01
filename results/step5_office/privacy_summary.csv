@@ -1,0 +1,4 @@
+﻿hold,frames_decoded,annotated_frames,gt_face_boxes,exposed_face_boxes_at_95,exposure_rate_at_95,mean_face_box_coverage,persisted_mask_instances_all_frames,mean_tracker_ms,mean_detector_ms_shared,mean_overmasked_area_outside_gt
+0,80,80,238,209,0.878151,0.136186,0,0.038231,16.2107,0.002319
+3,80,80,238,196,0.823529,0.194603,21,0.027189,16.2107,0.004001
+5,80,80,238,193,0.810924,0.218444,31,0.024296,16.2107,0.004868

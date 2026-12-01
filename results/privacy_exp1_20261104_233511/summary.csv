@@ -1,0 +1,2 @@
+method,frames,wall_seconds,wall_fps_including_artifacts,measured_pipeline_fps_excluding_artifacts,mean_compute_ms,p50_compute_ms,p95_compute_ms,mean_detect_ms,mean_anonymization_ms,mean_segmentation_ms,mean_composite_ms,mean_encode_ms,mean_process_cpu_percent,max_process_ram_mb,total_detected_faces,total_masked_regions,segmentation_failures,face_recall_measured
+avatar,15,3.458,4.338,4.575,83.672,71.895,140.316,40.335,1.151,15.992,26.194,5.553,185.553,528.34,45,45,0,False

@@ -1,0 +1,32 @@
+{
+  "experiment": "QuietFrame full integrated benchmark, fixed sequential source frames",
+  "timestamp": "2026-11-06T14:17:27.244365",
+  "foreground": "E:\\Kernel_Vector\\ML_project\\Video-call-virtual-background-privacy\\quietframe_video_test\\bystander_privacy_m1\\assets\\foreground\\speaker.mp4",
+  "background": "E:\\Kernel_Vector\\ML_project\\Video-call-virtual-background-privacy\\quietframe_video_test\\bystander_privacy_m1\\assets\\background\\office.mp4",
+  "foreground_sha256": "ffea6d55597f5e6af0971cc76b2a7ed3cc2e23435c39fdf268d3370b4b5d9821",
+  "background_sha256": "1f85c4db5d485f1d9deee9fdfe5103c393a9ddd3a22db71ea264000d46a61d51",
+  "annotation_file": "E:\\Kernel_Vector\\ML_project\\Video-call-virtual-background-privacy\\quietframe_video_test\\bystander_privacy_m1\\results\\face_gt_office_v2.json",
+  "width": 640,
+  "height": 360,
+  "frames": 80,
+  "threads": 2,
+  "repeats": 1,
+  "warmup_per_trial": 3,
+  "holds": [
+    5
+  ],
+  "yunet_threshold": 0.65,
+  "padding": 0.25,
+  "coverage_threshold": 0.95,
+  "opencv_version": "4.11.0",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "save_videos": true,
+  "output_fps_container_only": 15.0,
+  "scope": "Two prerecorded MP4 streams. Sequential source-frame processing, no webcam capture, GUI, source skipping, or live media synchronization. Video decoding is included. Encoding included only when --save-videos, and only in repeat 1. Compare timing without --save-videos.",
+  "privacy_warning": "Geometric face-box coverage does not establish irreversible anonymization, non-identifiability, or legal privacy compliance.",
+  "foreground_warning": "segmentation_ok checks the existence/size of the segmentation mask, not correct preservation of the speaker.",
+  "detector": "YuNet",
+  "segmenter": "MediaPipe selfie segmentation model_selection=0",
+  "mask": "opaque padded rectangles with synthetic cartoon",
+  "tracking": "TemporalPrivacyGuardV2, frame_advance=1 for all consecutive source frames"
+}

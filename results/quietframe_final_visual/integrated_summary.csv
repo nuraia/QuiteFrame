@@ -1,0 +1,2 @@
+﻿hold,repeat,frames,throughput_fps_measured,mean_processing_ms,p95_processing_ms,mean_decode_resize_ms,mean_detect_ms,mean_track_ms,mean_mask_render_ms,mean_segmentation_composite_ms,mean_encode_ms,mean_cpu_percent_process,mean_ram_mb_process,segmentation_ok_frames,total_detected_boxes,persisted_mask_instances,gt_face_instances,gt_exposed_at_95,gt_exposure_percent,gt_mean_coverage_percent
+5,1,80,9.523,105.007,124.362,62.714,17.374,0.17,0.394,22.635,1.72,195.89,860.002,80,255,23,320,272,85.0,69.89

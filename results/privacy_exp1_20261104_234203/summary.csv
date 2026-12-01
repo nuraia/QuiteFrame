@@ -1,0 +1,4 @@
+method,frames,wall_seconds,wall_fps_including_artifacts,measured_pipeline_fps_excluding_artifacts,mean_compute_ms,p50_compute_ms,p95_compute_ms,mean_detect_ms,mean_anonymization_ms,mean_segmentation_ms,mean_composite_ms,mean_encode_ms,mean_process_cpu_percent,max_process_ram_mb,total_detected_faces,total_masked_regions,segmentation_failures,face_recall_measured
+blur,150,30.374,4.938,5.004,84.601,76.881,133.883,41.541,3.26,15.101,24.699,3.479,179.513,581.88,450,450,0,False
+pixelate,150,36.804,4.076,4.108,102.638,106.131,145.789,52.591,0.496,19.064,30.488,4.321,174.465,584.77,450,450,0,False
+avatar,150,39.332,3.814,3.846,111.783,113.462,135.122,58.698,1.93,19.781,31.375,4.933,171.195,584.61,450,450,0,False

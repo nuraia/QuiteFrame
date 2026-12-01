@@ -1,0 +1,2 @@
+detector,annotated_frames,gt_face_boxes,predicted_boxes,TP,FP,FN,precision,recall,f1,mean_matched_iou,mean_gt_box_coverage_proxy,gt_box_coverage_ge95_rate,mean_detect_ms,p50_detect_ms,p95_detect_ms,detector_only_fps_equivalent
+blazeface,30,90,84,73,11,17,0.869,0.8111,0.8391,0.6525,0.9159,0.8,9.132,9.38,11.852,109.5

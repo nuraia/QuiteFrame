@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-11-08T20:03:58.500033",
+  "scope": "Paired visual case study, not quantitative privacy evaluation",
+  "foreground": "E:\\Kernel_Vector\\ML_project\\Video-call-virtual-background-privacy\\quietframe_video_test\\bystander_privacy_m1\\assets\\foreground\\speaker.mp4",
+  "backgrounds": {
+    "ordinary": "E:\\Kernel_Vector\\ML_project\\Video-call-virtual-background-privacy\\quietframe_video_test\\bystander_privacy_m1\\assets\\background\\crowd.mp4",
+    "reflection": "E:\\Kernel_Vector\\ML_project\\Video-call-virtual-background-privacy\\quietframe_video_test\\bystander_privacy_m1\\assets\\background\\office.mp4",
+    "crowded": "E:\\Kernel_Vector\\ML_project\\Video-call-virtual-background-privacy\\quietframe_video_test\\bystander_privacy_m1\\assets\\background\\crowd2.mp4"
+  },
+  "frames": [
+    10,
+    20,
+    40,
+    60
+  ],
+  "resolution": [
+    640,
+    360
+  ],
+  "detector": "YuNet",
+  "threshold": 0.65,
+  "tracker": "TemporalPrivacyGuardV2",
+  "hold": 3,
+  "padding": 0.25,
+  "speaker_segmentation": "MediaPipe Selfie model_selection=0",
+  "render": "Same foreground mask for before/after, opaque synthetic cartoon ROI",
+  "note": "Masking failures and missed detections remain visible. No claims of identity protection should be inferred."
+}
